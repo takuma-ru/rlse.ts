@@ -13,6 +13,8 @@ checks, versioning, publishing, tags, changelogs, and GitHub Releases.
 - Lighter than `changesets`: no changeset files or monorepo planner required for
   simple package releases.
 
+See also the [rlse.ts case study on takumaru.dev](https://takumaru.dev/works/rlse-ts).
+
 ## Getting Started
 
 ### 1. Install
